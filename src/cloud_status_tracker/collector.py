@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
 import urllib.error
 import urllib.request
@@ -26,11 +27,6 @@ from .models import (
 from .sources import DEFAULT_USER_AGENT, PROVIDER_SOURCES, ProviderSource
 
 logger = logging.getLogger(__name__)
-
-
-# ---------------------------------------------------------------------------
-# HTTP helpers
-# ---------------------------------------------------------------------------
 
 
 def _http_get(url: str, timeout: float, user_agent: str) -> tuple[bytes, float, int]:
@@ -75,9 +71,19 @@ def _normalize_timestamp(value: str | None) -> str | None:
         return None
 
 
-# ---------------------------------------------------------------------------
-# Parsers
-# ---------------------------------------------------------------------------
+_POP_LOCATION_RE = re.compile(r"\s+-\s+\([A-Z]{3}\)$")
+
+
+def _is_pop_location(name: str) -> bool:
+    """Return True if ``name`` looks like a Statuspage PoP location.
+
+    Matches names that end with `` - (XXX)`` where ``XXX`` is exactly three
+    uppercase ASCII letters — the IATA-style airport code convention used by
+    Statuspage instances such as Cloudflare's. Product components
+    (``Workers``, ``Queues``, ``WARP``, ``API`` ...) do not match, so they
+    are kept as-is.
+    """
+    return bool(_POP_LOCATION_RE.search(name))
 
 
 def _parse_statuspage_v2(
@@ -107,8 +113,12 @@ def _parse_statuspage_v2(
         if not raw:
             continue
         comp_status = normalize_status(raw)
-        if comp_status != "operational":
-            degraded.append(str(comp.get("name") or comp.get("id") or "unknown"))
+        if comp_status == "operational":
+            continue
+        name = str(comp.get("name") or comp.get("id") or "unknown")
+        if _is_pop_location(name):
+            continue
+        degraded.append(name)
 
     # ---- incidents ----------------------------------------------------
     incidents_raw = payload.get("incidents") or []
@@ -270,11 +280,6 @@ def _parse_rss(
         updated_at=checked_at,
     )
     return provider, incidents
-
-
-# ---------------------------------------------------------------------------
-# Public API
-# ---------------------------------------------------------------------------
 
 
 def check_provider(

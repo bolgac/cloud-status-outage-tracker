@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 from src.cloud_status_tracker import collector as collector_module
 from src.cloud_status_tracker.collector import (
+    _is_pop_location,
     _parse_statuspage_v2,
     check_all,
     check_provider,
@@ -85,6 +86,42 @@ class StatuspageParserTestCase(unittest.TestCase):
         )
         provider, _ = _parse_statuspage_v2(payload, src, "2025-01-01T00:00:00Z")
         self.assertIn("API", provider.degraded_components)
+
+    def test_pop_locations_are_filtered_out(self):
+        src = _source()
+        payload = _statuspage(
+            indicator="minor",
+            components=[
+                {"name": "São Paulo, Brazil - (GRU)", "status": "degraded_performance"},
+                {
+                    "name": "Albuquerque, United States - (ABQ)",
+                    "status": "degraded_performance",
+                },
+                {"name": "Kaohsiung City - (KHH)", "status": "degraded_performance"},
+                {"name": "Workers", "status": "degraded_performance"},
+                {"name": "Queues", "status": "operational"},
+                {"name": "API", "status": "operational"},
+            ],
+        )
+        provider, _ = _parse_statuspage_v2(payload, src, "2025-01-01T00:00:00Z")
+        self.assertEqual(provider.degraded_components, ["Workers"])
+
+    def test_pop_location_detection(self):
+        # Matches: "City, Country - (IATA)"
+        self.assertTrue(_is_pop_location("Albuquerque, United States - (ABQ)"))
+        self.assertTrue(_is_pop_location("São Paulo, Brazil - (GRU)"))
+        self.assertTrue(_is_pop_location("Kaohsiung City - (KHH)"))
+
+        # Does not match: product names
+        self.assertFalse(_is_pop_location("Workers"))
+        self.assertFalse(_is_pop_location("API"))
+        self.assertFalse(_is_pop_location("WARP"))
+
+        # Does not match: malformed codes
+        self.assertFalse(_is_pop_location("API - (US)"))      # 2 letters
+        self.assertFalse(_is_pop_location("API - (USAA)"))    # 4 letters
+        self.assertFalse(_is_pop_location("API - (abc)"))     # lowercase
+        self.assertFalse(_is_pop_location("API-(ABC)"))       # no spaces around dash
 
     def test_with_active_incident(self):
         src = _source()

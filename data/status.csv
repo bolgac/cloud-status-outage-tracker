@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,958.38,3,"Network Performance Issues in São Paulo, Brazil",Workers|Queues|WARP,2026-12-20T14:32:31Z,2026-12-20T14:32:31Z
-github,GitHub,operational,True,412.2,0,,,2026-12-20T14:32:32Z,2026-12-20T14:32:32Z
-hetzner,Hetzner,operational,True,1046.1,0,,,2026-12-20T14:32:34Z,2026-12-20T14:32:34Z
-supabase,Supabase,operational,True,884.53,0,,,2026-12-20T14:32:33Z,2026-12-20T14:32:33Z
-vercel,Vercel,operational,True,795.41,0,,,2026-12-20T14:32:32Z,2026-12-20T14:32:32Z
+cloudflare,Cloudflare,degraded_performance,False,852.0,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-20T16:36:10Z,2026-12-20T16:36:10Z
+github,GitHub,operational,True,527.91,0,,,2026-12-20T16:36:11Z,2026-12-20T16:36:11Z
+hetzner,Hetzner,operational,True,952.34,0,,,2026-12-20T16:36:13Z,2026-12-20T16:36:13Z
+supabase,Supabase,operational,True,898.12,0,,,2026-12-20T16:36:12Z,2026-12-20T16:36:12Z
+vercel,Vercel,operational,True,837.85,0,,,2026-12-20T16:36:11Z,2026-12-20T16:36:11Z

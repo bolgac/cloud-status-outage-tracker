@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T21:56:26Z",
-  "checked_at": "2026-12-20T21:56:26Z",
+  "updated_at": "2026-12-20T22:57:07Z",
+  "checked_at": "2026-12-20T22:57:07Z",
   "count": 5,
   "providers": [
     {
@@ -8,7 +8,7 @@
       "name": "Cloudflare",
       "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": 813.89,
+      "latency_ms": 1132.51,
       "incident_count": 2,
       "active_incident_title": "Incorrect geo location for some Cloudflare WARP users",
       "degraded_components": [
@@ -16,51 +16,51 @@
         "Queues",
         "WARP"
       ],
-      "checked_at": "2026-12-20T21:56:26Z",
-      "updated_at": "2026-12-20T21:56:26Z"
+      "checked_at": "2026-12-20T22:57:07Z",
+      "updated_at": "2026-12-20T22:57:07Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 306.33,
+      "latency_ms": 383.71,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-20T21:56:27Z",
-      "updated_at": "2026-12-20T21:56:27Z"
+      "checked_at": "2026-12-20T22:57:08Z",
+      "updated_at": "2026-12-20T22:57:08Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 747.67,
+      "latency_ms": 1006.83,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-20T21:56:28Z",
-      "updated_at": "2026-12-20T21:56:28Z"
+      "checked_at": "2026-12-20T22:57:10Z",
+      "updated_at": "2026-12-20T22:57:10Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 686.16,
+      "latency_ms": 784.77,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-20T21:56:27Z",
-      "updated_at": "2026-12-20T21:56:27Z"
+      "checked_at": "2026-12-20T22:57:10Z",
+      "updated_at": "2026-12-20T22:57:10Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
       "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": 478.93,
+      "latency_ms": 1203.0,
       "incident_count": 1,
       "active_incident_title": "Elevated CDN request and function errors",
       "degraded_components": [
@@ -84,8 +84,8 @@
         "SYD1 - Sydney, Australia",
         "YUL1 - Montr\u00e9al, Canada"
       ],
-      "checked_at": "2026-12-20T21:56:27Z",
-      "updated_at": "2026-12-20T21:56:27Z"
+      "checked_at": "2026-12-20T22:57:08Z",
+      "updated_at": "2026-12-20T22:57:08Z"
     }
   ]
 }

@@ -51,7 +51,7 @@ The published datasets are maintained by an automated pipeline that checks **eve
 - **Per-provider isolation, not fallback** — every provider record is produced side-by-side. If one fails, it is logged with `status: "unknown"` and the run continues with the rest.
 - **Status, incidents, and latency are collected together** — each check hits a single endpoint per provider (the Statuspage API for most providers, or a direct HTTP probe for Hetzner). `status` and `incidents` come from the parsed response, while `latency_ms` measures the HTTP round-trip time of that same check.
 - **No API keys required** — every source is a public status endpoint (Statuspage API or status page URL). Nothing requires credentials, tokens, or paid access.
-- **Diff-tracked publishing** — snapshots are only written and committed when a material change occurs: a status flip, an availability flip, a new or resolved incident, an incident title/status change, or a change to the degraded component list. Latency jitter alone does **not** trigger a commit.
+- **Diff-tracked publishing** — snapshots are only written and committed when a material change occurs: a status flip, an availability flip, a new or resolved incident, an incident title/status change, a change to the degraded component list, or a latency change exceeding **both** 100 ms and 20% of the previous reading. Small latency jitter does **not** trigger a commit.
 
 **Cadence:** hourly by default (`SCHEDULER_INTERVAL_MINUTES=60`), configurable via the companion server worker.
 

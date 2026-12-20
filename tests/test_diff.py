@@ -62,11 +62,6 @@ class MaterialChangeTestCase(unittest.TestCase):
         s2 = _snap(providers=[_provider()])
         self.assertFalse(has_material_change(s1, s2))
 
-    def test_latency_jitter_only_is_not_material(self):
-        s1 = _snap(providers=[_provider(latency=100.0)])
-        s2 = _snap(providers=[_provider(latency=250.0)])
-        self.assertFalse(has_material_change(s1, s2))
-
     def test_status_change_is_material(self):
         s1 = _snap(providers=[_provider(status="operational")])
         s2 = _snap(
@@ -177,6 +172,75 @@ class MaterialChangeTestCase(unittest.TestCase):
         s1 = _snap(providers=[_provider(slug="a"), _provider(slug="b")])
         s2 = _snap(providers=[_provider(slug="b"), _provider(slug="a")])
         self.assertFalse(has_material_change(s1, s2))
+
+
+class LatencyThresholdTestCase(unittest.TestCase):
+    """Tests for the latency-based commit trigger."""
+
+    def test_small_latency_jitter_is_not_material(self):
+        # 50.0 -> 60.0 : delta=10ms, threshold=max(100, 10)=100 → no trigger
+        s1 = _snap(providers=[_provider(latency=50.0)])
+        s2 = _snap(providers=[_provider(latency=60.0)])
+        self.assertFalse(has_material_change(s1, s2))
+
+    def test_latency_jump_above_absolute_threshold_is_material(self):
+        # 50.0 -> 250.0 : delta=200ms, threshold=max(100, 10)=100 → trigger
+        s1 = _snap(providers=[_provider(latency=50.0)])
+        s2 = _snap(providers=[_provider(latency=250.0)])
+        self.assertTrue(has_material_change(s1, s2))
+
+    def test_latency_change_below_relative_threshold_is_not_material(self):
+        # 1000.0 -> 1100.0 : delta=100ms, threshold=max(100, 200)=200 → no trigger
+        s1 = _snap(providers=[_provider(latency=1000.0)])
+        s2 = _snap(providers=[_provider(latency=1100.0)])
+        self.assertFalse(has_material_change(s1, s2))
+
+    def test_latency_change_at_relative_threshold_is_material(self):
+        # 1000.0 -> 1200.0 : delta=200ms, threshold=max(100, 200)=200 → trigger
+        s1 = _snap(providers=[_provider(latency=1000.0)])
+        s2 = _snap(providers=[_provider(latency=1200.0)])
+        self.assertTrue(has_material_change(s1, s2))
+
+    def test_latency_appearing_is_material(self):
+        s1 = _snap(providers=[_provider(latency=None)])
+        s2 = _snap(providers=[_provider(latency=50.0)])
+        self.assertTrue(has_material_change(s1, s2))
+
+    def test_latency_disappearing_is_material(self):
+        s1 = _snap(providers=[_provider(latency=50.0)])
+        s2 = _snap(providers=[_provider(latency=None)])
+        self.assertTrue(has_material_change(s1, s2))
+
+    def test_both_none_latency_is_not_material(self):
+        s1 = _snap(providers=[_provider(latency=None)])
+        s2 = _snap(providers=[_provider(latency=None)])
+        self.assertFalse(has_material_change(s1, s2))
+
+    def test_latency_trigger_disabled_when_thresholds_zero(self):
+        s1 = _snap(providers=[_provider(latency=50.0)])
+        s2 = _snap(providers=[_provider(latency=999.0)])
+        self.assertFalse(
+            has_material_change(
+                s1, s2, latency_threshold_ms=0, latency_threshold_pct=0
+            )
+        )
+
+    def test_custom_thresholds_are_respected(self):
+        # delta=30ms, threshold=max(50, 5*0.1=0.5)=50 → no trigger
+        s1 = _snap(providers=[_provider(latency=5.0)])
+        s2 = _snap(providers=[_provider(latency=35.0)])
+        self.assertFalse(
+            has_material_change(
+                s1, s2, latency_threshold_ms=50, latency_threshold_pct=0.1
+            )
+        )
+
+        # Same change, lower threshold: max(20, 0.5)=20 → trigger
+        self.assertTrue(
+            has_material_change(
+                s1, s2, latency_threshold_ms=20, latency_threshold_pct=0.1
+            )
+        )
 
 
 if __name__ == "__main__":

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud-status-outage-tracker"
+version = "1.0.0"
+description = "Automated live health, component outage, and incident tracker across major cloud infrastructure & developer platform providers."
+requires-python = ">=3.11"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "bolgac" }]
+keywords = ["cloud", "status", "outage", "incident", "monitoring", "dataset"]
+
+[project.scripts]
+cloud-status = "cloud_status_tracker.cli:main"
+cloud-status-check = "cloud_status_tracker.check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cloud_status_tracker = ["py.typed"]

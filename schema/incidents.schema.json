@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bolgac/cloud-status-outage-tracker/schema/incidents.schema.json",
+  "title": "Cloud Incidents Snapshot",
+  "type": "object",
+  "required": ["updated_at", "count", "incidents"],
+  "additionalProperties": false,
+  "properties": {
+    "updated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "count": { "type": "integer", "minimum": 0 },
+    "incidents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "provider", "title", "status", "impact",
+          "affected_components", "started_at", "resolved_at", "updated_at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "provider": { "type": "string", "minLength": 1 },
+          "title": { "type": "string" },
+          "status": { "type": "string" },
+          "impact": { "type": "string" },
+          "affected_components": { "type": "array", "items": { "type": "string" } },
+          "started_at": { "type": ["string", "null"] },
+          "resolved_at": { "type": ["string", "null"] },
+          "updated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" }
+        }
+      }
+    }
+  }
+}

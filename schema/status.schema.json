@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bolgac/cloud-status-outage-tracker/schema/status.schema.json",
+  "title": "Cloud Status Snapshot",
+  "type": "object",
+  "required": ["updated_at", "checked_at", "count", "providers"],
+  "additionalProperties": false,
+  "properties": {
+    "updated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "checked_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "count": { "type": "integer", "minimum": 0 },
+    "providers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "provider", "name", "status", "is_available", "latency_ms",
+          "incident_count", "active_incident_title", "degraded_components",
+          "checked_at", "updated_at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "provider": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "status": {
+            "type": "string",
+            "enum": [
+              "operational", "degraded_performance", "partial_outage",
+              "major_outage", "maintenance", "unknown"
+            ]
+          },
+          "is_available": { "type": "boolean" },
+          "latency_ms": { "type": ["number", "null"], "minimum": 0 },
+          "incident_count": { "type": "integer", "minimum": 0 },
+          "active_incident_title": { "type": ["string", "null"] },
+          "degraded_components": { "type": "array", "items": { "type": "string" } },
+          "checked_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+          "updated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" }
+        }
+      }
+    }
+  }
+}

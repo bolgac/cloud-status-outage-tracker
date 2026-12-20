@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,852.0,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-20T16:36:10Z,2026-12-20T16:36:10Z
-github,GitHub,operational,True,527.91,0,,,2026-12-20T16:36:11Z,2026-12-20T16:36:11Z
-hetzner,Hetzner,operational,True,952.34,0,,,2026-12-20T16:36:13Z,2026-12-20T16:36:13Z
-supabase,Supabase,operational,True,898.12,0,,,2026-12-20T16:36:12Z,2026-12-20T16:36:12Z
-vercel,Vercel,operational,True,837.85,0,,,2026-12-20T16:36:11Z,2026-12-20T16:36:11Z
+cloudflare,Cloudflare,degraded_performance,False,776.07,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-20T20:37:20Z,2026-12-20T20:37:20Z
+github,GitHub,operational,True,555.48,0,,,2026-12-20T20:37:21Z,2026-12-20T20:37:21Z
+hetzner,Hetzner,operational,True,982.06,0,,,2026-12-20T20:37:23Z,2026-12-20T20:37:23Z
+supabase,Supabase,operational,True,676.4,0,,,2026-12-20T20:37:22Z,2026-12-20T20:37:22Z
+vercel,Vercel,degraded_performance,False,501.4,1,Elevated CDN request and function errors,"ARN1 - Stockholm, Sweden|BOM1 - Mumbai, India|CDG1 - Paris, France, Europe|CLE1 - Cleveland, East US|CPT1 - Cape Town, South Africa|DUB1 - Dublin, Ireland|FRA1 - Frankfurt, Germany, Europe|GRU1 - São Paulo, Brazil|HKG1 - Hong Kong|HND1 - Tokyo, Japan|IAD1 - Washington DC, USA|ICN1 - Seoul, South Korea|KIX1 - Osaka, Japan|LHR1 - London, UK|PDX1 - Portland, West US|SFO1 - San Francisco, CA, USA|SIN1 - Singapore|SYD1 - Sydney, Australia|YUL1 - Montréal, Canada",2026-12-20T20:37:21Z,2026-12-20T20:37:21Z

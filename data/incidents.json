@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T22:57:07Z",
-  "count": 3,
+  "updated_at": "2026-12-20T23:58:01Z",
+  "count": 2,
   "incidents": [
     {
       "id": "0ocqieaifg7h",
@@ -28,37 +28,6 @@
       "started_at": "2026-12-18T07:25:49Z",
       "resolved_at": null,
       "updated_at": "2026-12-18T07:26:16Z"
-    },
-    {
-      "id": "lvsvjh9pl9wm",
-      "provider": "vercel",
-      "title": "Elevated CDN request and function errors",
-      "status": "monitoring",
-      "impact": "major",
-      "affected_components": [
-        "ARN1 - Stockholm, Sweden",
-        "BOM1 - Mumbai, India",
-        "CDG1 - Paris, France, Europe",
-        "CLE1 - Cleveland, East US",
-        "CPT1 - Cape Town, South Africa",
-        "DUB1 - Dublin, Ireland",
-        "FRA1 - Frankfurt, Germany, Europe",
-        "GRU1 - S\u00e3o Paulo, Brazil",
-        "HKG1 - Hong Kong",
-        "HND1 - Tokyo, Japan",
-        "IAD1 - Washington DC, USA",
-        "ICN1 - Seoul, South Korea",
-        "KIX1 - Osaka, Japan",
-        "LHR1 - London, UK",
-        "PDX1 - Portland, West US",
-        "SFO1 - San Francisco, CA, USA",
-        "SIN1 - Singapore",
-        "SYD1 - Sydney, Australia",
-        "YUL1 - Montr\u00e9al, Canada"
-      ],
-      "started_at": "2026-12-20T20:19:12Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-20T20:19:12Z"
     }
   ]
 }

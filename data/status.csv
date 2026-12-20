@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,1132.51,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-20T22:57:07Z,2026-12-20T22:57:07Z
-github,GitHub,operational,True,383.71,0,,,2026-12-20T22:57:08Z,2026-12-20T22:57:08Z
-hetzner,Hetzner,operational,True,1006.83,0,,,2026-12-20T22:57:10Z,2026-12-20T22:57:10Z
-supabase,Supabase,operational,True,784.77,0,,,2026-12-20T22:57:10Z,2026-12-20T22:57:10Z
-vercel,Vercel,degraded_performance,False,1203.0,1,Elevated CDN request and function errors,"ARN1 - Stockholm, Sweden|BOM1 - Mumbai, India|CDG1 - Paris, France, Europe|CLE1 - Cleveland, East US|CPT1 - Cape Town, South Africa|DUB1 - Dublin, Ireland|FRA1 - Frankfurt, Germany, Europe|GRU1 - São Paulo, Brazil|HKG1 - Hong Kong|HND1 - Tokyo, Japan|IAD1 - Washington DC, USA|ICN1 - Seoul, South Korea|KIX1 - Osaka, Japan|LHR1 - London, UK|PDX1 - Portland, West US|SFO1 - San Francisco, CA, USA|SIN1 - Singapore|SYD1 - Sydney, Australia|YUL1 - Montréal, Canada",2026-12-20T22:57:08Z,2026-12-20T22:57:08Z
+cloudflare,Cloudflare,degraded_performance,False,889.38,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-20T23:58:01Z,2026-12-20T23:58:01Z
+github,GitHub,operational,True,471.58,0,,,2026-12-20T23:58:02Z,2026-12-20T23:58:02Z
+hetzner,Hetzner,operational,True,778.74,0,,,2026-12-20T23:58:04Z,2026-12-20T23:58:04Z
+supabase,Supabase,operational,True,777.78,0,,,2026-12-20T23:58:03Z,2026-12-20T23:58:03Z
+vercel,Vercel,operational,True,519.07,0,,,2026-12-20T23:58:03Z,2026-12-20T23:58:03Z

@@ -1,4 +1,1 @@
 id,provider,title,status,impact,affected_components,started_at,resolved_at,updated_at
-0ocqieaifg7h,cloudflare,Changes to Cloudflare Workers are not producing Event Subscription events,identified,minor,Workers|Queues,2026-11-10T01:53:58Z,,2026-11-11T05:05:06Z
-qknwl1v68721,cloudflare,Incorrect geo location for some Cloudflare WARP users,investigating,minor,WARP,2026-12-18T07:25:49Z,,2026-12-18T07:26:16Z
-zg1kbyd1497s,vercel,Elevated latency and errors in the Blob API in Washington (iad1),monitoring,minor,Blob,2026-12-21T13:38:05Z,,2026-12-21T13:38:42Z

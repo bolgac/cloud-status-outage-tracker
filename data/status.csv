@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,822.35,3,Increased HTTP Errors in Amsterdam,Workers|Queues|WARP,2026-12-21T15:47:53Z,2026-12-21T15:47:53Z
-github,GitHub,operational,True,522.19,0,,,2026-12-21T15:47:54Z,2026-12-21T15:47:54Z
-hetzner,Hetzner,operational,True,789.5,0,,,2026-12-21T15:48:26Z,2026-12-21T15:48:26Z
-supabase,Supabase,operational,True,678.62,0,,,2026-12-21T15:48:25Z,2026-12-21T15:48:25Z
-vercel,Vercel,unknown,False,,0,,,2026-12-21T15:47:55Z,2026-12-21T15:47:55Z
+cloudflare,Cloudflare,unknown,False,,0,,,2026-12-21T16:48:55Z,2026-12-21T16:48:55Z
+github,GitHub,operational,True,778.85,0,,,2026-12-21T16:49:05Z,2026-12-21T16:49:05Z
+hetzner,Hetzner,operational,True,1018.46,0,,,2026-12-21T16:49:07Z,2026-12-21T16:49:07Z
+supabase,Supabase,operational,True,660.92,0,,,2026-12-21T16:49:07Z,2026-12-21T16:49:07Z
+vercel,Vercel,operational,True,555.36,0,,,2026-12-21T16:49:06Z,2026-12-21T16:49:06Z

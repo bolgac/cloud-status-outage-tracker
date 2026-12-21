@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T08:07:28Z",
-  "checked_at": "2026-12-21T08:07:28Z",
+  "updated_at": "2026-12-21T13:46:00Z",
+  "checked_at": "2026-12-21T13:46:00Z",
   "count": 5,
   "providers": [
     {
@@ -8,7 +8,7 @@
       "name": "Cloudflare",
       "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": 877.53,
+      "latency_ms": 1693.71,
       "incident_count": 2,
       "active_incident_title": "Incorrect geo location for some Cloudflare WARP users",
       "degraded_components": [
@@ -16,56 +16,56 @@
         "Queues",
         "WARP"
       ],
-      "checked_at": "2026-12-21T08:07:28Z",
-      "updated_at": "2026-12-21T08:07:28Z"
+      "checked_at": "2026-12-21T13:46:00Z",
+      "updated_at": "2026-12-21T13:46:00Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 516.33,
+      "latency_ms": 1396.17,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T08:07:29Z",
-      "updated_at": "2026-12-21T08:07:29Z"
+      "checked_at": "2026-12-21T13:46:02Z",
+      "updated_at": "2026-12-21T13:46:02Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 859.11,
+      "latency_ms": 990.84,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T08:07:31Z",
-      "updated_at": "2026-12-21T08:07:31Z"
+      "checked_at": "2026-12-21T13:46:05Z",
+      "updated_at": "2026-12-21T13:46:05Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 655.01,
+      "latency_ms": 665.24,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-21T08:07:30Z",
-      "updated_at": "2026-12-21T08:07:30Z"
+      "checked_at": "2026-12-21T13:46:04Z",
+      "updated_at": "2026-12-21T13:46:04Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
       "status": "operational",
-      "is_available": true,
-      "latency_ms": 603.54,
-      "incident_count": 0,
-      "active_incident_title": null,
+      "is_available": false,
+      "latency_ms": 715.92,
+      "incident_count": 1,
+      "active_incident_title": "Elevated latency and errors in the Blob API in Washington (iad1)",
       "degraded_components": [],
-      "checked_at": "2026-12-21T08:07:29Z",
-      "updated_at": "2026-12-21T08:07:29Z"
+      "checked_at": "2026-12-21T13:46:03Z",
+      "updated_at": "2026-12-21T13:46:03Z"
     }
   ]
 }

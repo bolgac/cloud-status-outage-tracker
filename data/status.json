@@ -1,67 +1,71 @@
 {
-  "updated_at": "2026-12-22T01:08:55Z",
-  "checked_at": "2026-12-22T01:08:55Z",
+  "updated_at": "2026-12-22T02:09:35Z",
+  "checked_at": "2026-12-22T02:09:35Z",
   "count": 5,
   "providers": [
     {
       "provider": "cloudflare",
       "name": "Cloudflare",
-      "status": "unknown",
+      "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": null,
-      "incident_count": 0,
-      "active_incident_title": null,
-      "degraded_components": [],
-      "checked_at": "2026-12-22T01:08:55Z",
-      "updated_at": "2026-12-22T01:08:55Z"
+      "latency_ms": 2181.08,
+      "incident_count": 2,
+      "active_incident_title": "Incorrect geo location for some Cloudflare WARP users",
+      "degraded_components": [
+        "Workers",
+        "Queues",
+        "WARP"
+      ],
+      "checked_at": "2026-12-22T02:09:35Z",
+      "updated_at": "2026-12-22T02:09:35Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 782.48,
+      "latency_ms": 763.5,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-22T01:09:06Z",
-      "updated_at": "2026-12-22T01:09:06Z"
+      "checked_at": "2026-12-22T02:09:39Z",
+      "updated_at": "2026-12-22T02:09:39Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1137.67,
+      "latency_ms": 1204.89,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-22T01:09:14Z",
-      "updated_at": "2026-12-22T01:09:14Z"
+      "checked_at": "2026-12-22T02:09:41Z",
+      "updated_at": "2026-12-22T02:09:41Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
-      "is_available": false,
-      "latency_ms": 3256.88,
-      "incident_count": 1,
-      "active_incident_title": "GitHub preview branches stuck at configure",
+      "is_available": true,
+      "latency_ms": 1065.03,
+      "incident_count": 0,
+      "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-22T01:09:07Z",
-      "updated_at": "2026-12-22T01:09:07Z"
+      "checked_at": "2026-12-22T02:09:40Z",
+      "updated_at": "2026-12-22T02:09:40Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 717.46,
+      "latency_ms": 513.0,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-22T01:09:07Z",
-      "updated_at": "2026-12-22T01:09:07Z"
+      "checked_at": "2026-12-22T02:09:40Z",
+      "updated_at": "2026-12-22T02:09:40Z"
     }
   ]
 }

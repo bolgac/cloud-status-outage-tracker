@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,1324.6,3,Cloudflare Email Sending Setup Issues,Workers|Queues|Email Sending|WARP,2026-12-22T21:02:06Z,2026-12-22T21:02:06Z
-github,GitHub,operational,True,539.36,0,,,2026-12-22T21:02:07Z,2026-12-22T21:02:07Z
-hetzner,Hetzner,operational,True,1661.5,0,,,2026-12-22T21:02:09Z,2026-12-22T21:02:09Z
-supabase,Supabase,operational,True,1084.12,0,,,2026-12-22T21:02:08Z,2026-12-22T21:02:08Z
-vercel,Vercel,operational,True,587.88,0,,,2026-12-22T21:02:08Z,2026-12-22T21:02:08Z
+cloudflare,Cloudflare,degraded_performance,False,860.89,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-22T22:07:35Z,2026-12-22T22:07:35Z
+github,GitHub,operational,True,403.14,0,,,2026-12-22T22:07:36Z,2026-12-22T22:07:36Z
+hetzner,Hetzner,operational,True,908.33,0,,,2026-12-22T22:07:39Z,2026-12-22T22:07:39Z
+supabase,Supabase,operational,True,2546.05,0,,,2026-12-22T22:07:37Z,2026-12-22T22:07:37Z
+vercel,Vercel,operational,True,535.41,0,,,2026-12-22T22:07:36Z,2026-12-22T22:07:36Z

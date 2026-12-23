@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,1412.06,3,"Increased latency and cache purge delays in London, UK",Workers|Queues|WARP,2026-12-23T05:25:53Z,2026-12-23T05:25:53Z
-github,GitHub,operational,True,676.12,0,,,2026-12-23T05:25:54Z,2026-12-23T05:25:54Z
-hetzner,Hetzner,operational,True,5234.6,0,,,2026-12-23T05:25:57Z,2026-12-23T05:25:57Z
-supabase,Supabase,operational,True,1100.86,0,,,2026-12-23T05:25:56Z,2026-12-23T05:25:56Z
-vercel,Vercel,operational,True,834.15,0,,,2026-12-23T05:25:55Z,2026-12-23T05:25:55Z
+cloudflare,Cloudflare,degraded_performance,False,1240.57,3,"Increased latency and cache purge delays in London, UK",Workers|Queues|WARP,2026-12-23T06:28:12Z,2026-12-23T06:28:12Z
+github,GitHub,operational,True,403.26,0,,,2026-12-23T06:28:13Z,2026-12-23T06:28:13Z
+hetzner,Hetzner,operational,True,1024.45,0,,,2026-12-23T06:28:16Z,2026-12-23T06:28:16Z
+supabase,Supabase,operational,True,1143.69,0,,,2026-12-23T06:28:14Z,2026-12-23T06:28:14Z
+vercel,Vercel,operational,True,548.96,0,,,2026-12-23T06:28:14Z,2026-12-23T06:28:14Z

@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,unknown,False,,0,,,2026-12-24T01:28:26Z,2026-12-24T01:28:26Z
-github,GitHub,operational,True,489.45,0,,,2026-12-24T01:28:37Z,2026-12-24T01:28:37Z
-hetzner,Hetzner,operational,True,945.08,0,,,2026-12-24T01:28:40Z,2026-12-24T01:28:40Z
-supabase,Supabase,operational,True,1382.81,0,,,2026-12-24T01:28:38Z,2026-12-24T01:28:38Z
-vercel,Vercel,operational,True,704.27,0,,,2026-12-24T01:28:38Z,2026-12-24T01:28:38Z
+cloudflare,Cloudflare,degraded_performance,False,1424.27,3,Elevated errors when creating Workers with static assets,Workers|Queues|WARP,2026-12-24T02:31:02Z,2026-12-24T02:31:02Z
+github,GitHub,operational,True,488.6,0,,,2026-12-24T02:31:03Z,2026-12-24T02:31:03Z
+hetzner,Hetzner,operational,True,435.96,0,,,2026-12-24T02:31:05Z,2026-12-24T02:31:05Z
+supabase,Supabase,operational,True,1047.89,0,,,2026-12-24T02:31:04Z,2026-12-24T02:31:04Z
+vercel,Vercel,operational,True,529.57,0,,,2026-12-24T02:31:04Z,2026-12-24T02:31:04Z

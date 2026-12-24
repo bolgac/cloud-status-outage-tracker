@@ -1,67 +1,72 @@
 {
-  "updated_at": "2026-12-24T08:56:15Z",
-  "checked_at": "2026-12-24T08:56:15Z",
+  "updated_at": "2026-12-24T09:57:05Z",
+  "checked_at": "2026-12-24T09:57:05Z",
   "count": 5,
   "providers": [
     {
       "provider": "cloudflare",
       "name": "Cloudflare",
-      "status": "unknown",
+      "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": null,
-      "incident_count": 0,
-      "active_incident_title": null,
-      "degraded_components": [],
-      "checked_at": "2026-12-24T08:56:15Z",
-      "updated_at": "2026-12-24T08:56:15Z"
+      "latency_ms": 1230.5,
+      "incident_count": 3,
+      "active_incident_title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "degraded_components": [
+        "Network",
+        "Workers",
+        "Queues",
+        "WARP"
+      ],
+      "checked_at": "2026-12-24T09:57:05Z",
+      "updated_at": "2026-12-24T09:57:05Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 775.41,
+      "latency_ms": 748.52,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T08:56:26Z",
-      "updated_at": "2026-12-24T08:56:26Z"
+      "checked_at": "2026-12-24T09:57:06Z",
+      "updated_at": "2026-12-24T09:57:06Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1011.52,
+      "latency_ms": 729.07,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T08:57:00Z",
-      "updated_at": "2026-12-24T08:57:00Z"
+      "checked_at": "2026-12-24T09:57:09Z",
+      "updated_at": "2026-12-24T09:57:09Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1158.66,
+      "latency_ms": 1518.85,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T08:56:58Z",
-      "updated_at": "2026-12-24T08:56:58Z"
+      "checked_at": "2026-12-24T09:57:08Z",
+      "updated_at": "2026-12-24T09:57:08Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
-      "status": "unknown",
-      "is_available": false,
-      "latency_ms": null,
+      "status": "operational",
+      "is_available": true,
+      "latency_ms": 715.47,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T08:56:27Z",
-      "updated_at": "2026-12-24T08:56:27Z"
+      "checked_at": "2026-12-24T09:57:07Z",
+      "updated_at": "2026-12-24T09:57:07Z"
     }
   ]
 }

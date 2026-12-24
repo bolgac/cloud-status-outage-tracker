@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T15:02:54Z",
-  "checked_at": "2026-12-24T15:02:54Z",
+  "updated_at": "2026-12-24T16:03:25Z",
+  "checked_at": "2026-12-24T16:03:25Z",
   "count": 5,
   "providers": [
     {
@@ -12,56 +12,56 @@
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T15:02:54Z",
-      "updated_at": "2026-12-24T15:02:54Z"
+      "checked_at": "2026-12-24T16:03:25Z",
+      "updated_at": "2026-12-24T16:03:25Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 607.09,
+      "latency_ms": 776.7,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T15:03:05Z",
-      "updated_at": "2026-12-24T15:03:05Z"
+      "checked_at": "2026-12-24T16:03:36Z",
+      "updated_at": "2026-12-24T16:03:36Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 1182.57,
+      "latency_ms": 795.63,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T15:03:07Z",
-      "updated_at": "2026-12-24T15:03:07Z"
+      "checked_at": "2026-12-24T16:03:41Z",
+      "updated_at": "2026-12-24T16:03:41Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 997.04,
+      "latency_ms": 2860.93,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T15:03:06Z",
-      "updated_at": "2026-12-24T15:03:06Z"
+      "checked_at": "2026-12-24T16:03:38Z",
+      "updated_at": "2026-12-24T16:03:38Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 602.58,
+      "latency_ms": 1159.08,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-24T15:03:06Z",
-      "updated_at": "2026-12-24T15:03:06Z"
+      "checked_at": "2026-12-24T16:03:37Z",
+      "updated_at": "2026-12-24T16:03:37Z"
     }
   ]
 }

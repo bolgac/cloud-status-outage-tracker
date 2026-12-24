@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,1230.5,3,"Increased HTTP 522 Errors in Frankfurt, Germany",Network|Workers|Queues|WARP,2026-12-24T09:57:05Z,2026-12-24T09:57:05Z
-github,GitHub,operational,True,748.52,0,,,2026-12-24T09:57:06Z,2026-12-24T09:57:06Z
-hetzner,Hetzner,operational,True,729.07,0,,,2026-12-24T09:57:09Z,2026-12-24T09:57:09Z
-supabase,Supabase,operational,True,1518.85,0,,,2026-12-24T09:57:08Z,2026-12-24T09:57:08Z
-vercel,Vercel,operational,True,715.47,0,,,2026-12-24T09:57:07Z,2026-12-24T09:57:07Z
+cloudflare,Cloudflare,unknown,False,,0,,,2026-12-24T10:58:55Z,2026-12-24T10:58:55Z
+github,GitHub,operational,True,2431.81,0,,,2026-12-24T10:59:08Z,2026-12-24T10:59:08Z
+hetzner,Hetzner,operational,True,913.13,0,,,2026-12-24T10:59:17Z,2026-12-24T10:59:17Z
+supabase,Supabase,operational,True,779.93,0,,,2026-12-24T10:59:16Z,2026-12-24T10:59:16Z
+vercel,Vercel,operational,True,1196.98,0,,,2026-12-24T10:59:15Z,2026-12-24T10:59:15Z

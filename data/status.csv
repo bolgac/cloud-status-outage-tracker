@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,1710.89,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-24T21:10:20Z,2026-12-24T21:10:20Z
-github,GitHub,operational,True,288.09,0,,,2026-12-24T21:10:21Z,2026-12-24T21:10:21Z
-hetzner,Hetzner,operational,True,1088.9,0,,,2026-12-24T21:10:54Z,2026-12-24T21:10:54Z
-supabase,Supabase,operational,True,395.48,0,,,2026-12-24T21:10:53Z,2026-12-24T21:10:53Z
-vercel,Vercel,unknown,False,,0,,,2026-12-24T21:10:22Z,2026-12-24T21:10:22Z
+cloudflare,Cloudflare,unknown,False,,0,,,2026-12-24T22:10:59Z,2026-12-24T22:10:59Z
+github,GitHub,operational,True,1434.99,0,,,2026-12-24T22:11:10Z,2026-12-24T22:11:10Z
+hetzner,Hetzner,operational,True,498.44,0,,,2026-12-24T22:11:44Z,2026-12-24T22:11:44Z
+supabase,Supabase,operational,True,934.24,0,,,2026-12-24T22:11:43Z,2026-12-24T22:11:43Z
+vercel,Vercel,unknown,False,,0,,,2026-12-24T22:11:12Z,2026-12-24T22:11:12Z

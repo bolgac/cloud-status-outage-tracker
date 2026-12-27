@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:40:47Z",
+  "updated_at": "2026-12-27T18:40:53Z",
   "count": 3,
   "incidents": [
     {
@@ -33,12 +33,12 @@
       "id": "01MAW7MQ44VZY83863VYA4Y06N",
       "provider": "supabase",
       "title": "Customer Login Issues",
-      "status": "identified",
+      "status": "monitoring",
       "impact": "minor",
       "affected_components": [],
       "started_at": "2026-12-27T17:09:16Z",
       "resolved_at": null,
-      "updated_at": "2026-12-27T17:18:33Z"
+      "updated_at": "2026-12-27T18:39:01Z"
     }
   ]
 }

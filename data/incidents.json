@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29T23:48:54Z",
-  "count": 2,
+  "updated_at": "2026-12-30T01:49:01Z",
+  "count": 3,
   "incidents": [
+    {
+      "id": "0f4y1p51axmn",
+      "provider": "cloudflare",
+      "title": "Errors on some R2 custom domains",
+      "status": "identified",
+      "impact": "minor",
+      "affected_components": [
+        "R2"
+      ],
+      "started_at": "2026-12-30T01:35:05Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-30T01:35:32Z"
+    },
     {
       "id": "0ocqieaifg7h",
       "provider": "cloudflare",

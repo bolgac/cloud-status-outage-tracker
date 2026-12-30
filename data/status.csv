@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,291.89,1,Incorrect geo location for some Cloudflare WARP users,WARP,2026-12-30T21:50:22Z,2026-12-30T21:50:22Z
-github,GitHub,degraded_performance,False,175.77,1,Run start delays for Actions runners,Actions,2026-12-30T21:50:23Z,2026-12-30T21:50:23Z
-hetzner,Hetzner,operational,True,296.83,0,,,2026-12-30T21:50:24Z,2026-12-30T21:50:24Z
-supabase,Supabase,operational,True,299.19,0,,,2026-12-30T21:50:23Z,2026-12-30T21:50:23Z
-vercel,Vercel,operational,True,323.59,0,,,2026-12-30T21:50:23Z,2026-12-30T21:50:23Z
+cloudflare,Cloudflare,degraded_performance,False,280.34,1,Incorrect geo location for some Cloudflare WARP users,WARP,2026-12-30T23:50:29Z,2026-12-30T23:50:29Z
+github,GitHub,degraded_performance,False,208.52,1,Run start delays for Actions runners,Actions,2026-12-30T23:50:29Z,2026-12-30T23:50:29Z
+hetzner,Hetzner,operational,True,238.6,0,,,2026-12-30T23:50:30Z,2026-12-30T23:50:30Z
+supabase,Supabase,operational,True,318.63,0,,,2026-12-30T23:50:30Z,2026-12-30T23:50:30Z
+vercel,Vercel,operational,True,329.4,0,,,2026-12-30T23:50:30Z,2026-12-30T23:50:30Z

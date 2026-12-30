@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,324.66,3,Network Interconnect issues in Phoenix,Workers|Queues|WARP,2026-12-30T13:49:50Z,2026-12-30T13:49:50Z
-github,GitHub,degraded_performance,False,253.7,1,Delays in Actions runner group updates,Actions,2026-12-30T13:49:51Z,2026-12-30T13:49:51Z
-hetzner,Hetzner,operational,True,224.55,0,,,2026-12-30T13:49:52Z,2026-12-30T13:49:52Z
-supabase,Supabase,operational,True,331.65,0,,,2026-12-30T13:49:51Z,2026-12-30T13:49:51Z
-vercel,Vercel,operational,True,247.8,0,,,2026-12-30T13:49:51Z,2026-12-30T13:49:51Z
+cloudflare,Cloudflare,degraded_performance,False,279.57,2,Incorrect geo location for some Cloudflare WARP users,Workers|Queues|WARP,2026-12-30T14:49:55Z,2026-12-30T14:49:55Z
+github,GitHub,degraded_performance,False,277.35,1,Delays in Actions runner group updates,Actions,2026-12-30T14:49:55Z,2026-12-30T14:49:55Z
+hetzner,Hetzner,operational,True,297.56,0,,,2026-12-30T14:49:56Z,2026-12-30T14:49:56Z
+supabase,Supabase,operational,True,295.2,0,,,2026-12-30T14:49:56Z,2026-12-30T14:49:56Z
+vercel,Vercel,operational,True,410.6,0,,,2026-12-30T14:49:55Z,2026-12-30T14:49:55Z

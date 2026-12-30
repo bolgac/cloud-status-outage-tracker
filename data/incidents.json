@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-30T13:49:50Z",
-  "count": 4,
+  "updated_at": "2026-12-30T14:49:55Z",
+  "count": 3,
   "incidents": [
-    {
-      "id": "0cff0oosv7m5",
-      "provider": "cloudflare",
-      "title": "Network Interconnect issues in Phoenix",
-      "status": "monitoring",
-      "impact": "minor",
-      "affected_components": [
-        "Phoenix, United States - (PHX)"
-      ],
-      "started_at": "2026-12-30T08:49:56Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-30T13:23:36Z"
-    },
     {
       "id": "0ocqieaifg7h",
       "provider": "cloudflare",
@@ -53,7 +40,7 @@
       ],
       "started_at": "2026-12-30T12:13:09Z",
       "resolved_at": null,
-      "updated_at": "2026-12-30T13:16:21Z"
+      "updated_at": "2026-12-30T14:01:31Z"
     }
   ]
 }

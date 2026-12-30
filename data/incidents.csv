@@ -1,4 +1,4 @@
 id,provider,title,status,impact,affected_components,started_at,resolved_at,updated_at
-0f4y1p51axmn,cloudflare,Errors on some R2 custom domains,identified,minor,R2,2026-12-30T01:35:05Z,,2026-12-30T01:35:32Z
 0ocqieaifg7h,cloudflare,Changes to Cloudflare Workers are not producing Event Subscription events,identified,minor,Workers|Queues,2026-11-10T01:53:58Z,,2026-11-11T05:05:06Z
 qknwl1v68721,cloudflare,Incorrect geo location for some Cloudflare WARP users,investigating,minor,WARP,2026-12-18T07:25:49Z,,2026-12-21T15:35:44Z
+01MB2EZDZW7588ZHAX5BG3XRW3,supabase,Project availability issues in sa-east-1,identified,none,,2026-12-30T03:12:54Z,,2026-12-30T03:47:42Z

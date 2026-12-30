@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-30T01:49:01Z",
+  "updated_at": "2026-12-30T03:49:08Z",
   "count": 3,
   "incidents": [
-    {
-      "id": "0f4y1p51axmn",
-      "provider": "cloudflare",
-      "title": "Errors on some R2 custom domains",
-      "status": "identified",
-      "impact": "minor",
-      "affected_components": [
-        "R2"
-      ],
-      "started_at": "2026-12-30T01:35:05Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-30T01:35:32Z"
-    },
     {
       "id": "0ocqieaifg7h",
       "provider": "cloudflare",
@@ -41,6 +28,17 @@
       "started_at": "2026-12-18T07:25:49Z",
       "resolved_at": null,
       "updated_at": "2026-12-21T15:35:44Z"
+    },
+    {
+      "id": "01MB2EZDZW7588ZHAX5BG3XRW3",
+      "provider": "supabase",
+      "title": "Project availability issues in sa-east-1",
+      "status": "identified",
+      "impact": "none",
+      "affected_components": [],
+      "started_at": "2026-12-30T03:12:54Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-30T03:47:42Z"
     }
   ]
 }

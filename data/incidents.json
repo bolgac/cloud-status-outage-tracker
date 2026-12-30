@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T11:49:39Z",
-  "count": 3,
+  "updated_at": "2026-12-30T12:49:44Z",
+  "count": 4,
   "incidents": [
     {
       "id": "0cff0oosv7m5",
@@ -41,6 +41,19 @@
       "started_at": "2026-12-18T07:25:49Z",
       "resolved_at": null,
       "updated_at": "2026-12-21T15:35:44Z"
+    },
+    {
+      "id": "2cybvqg9d47d",
+      "provider": "github",
+      "title": "Delays in Actions runner group updates",
+      "status": "investigating",
+      "impact": "minor",
+      "affected_components": [
+        "Actions"
+      ],
+      "started_at": "2026-12-30T12:13:09Z",
+      "resolved_at": null,
+      "updated_at": "2026-12-30T12:44:49Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 provider,name,status,is_available,latency_ms,incident_count,active_incident_title,degraded_components,checked_at,updated_at
-cloudflare,Cloudflare,degraded_performance,False,295.16,3,Network Interconnect issues in Phoenix,Workers|Queues|WARP,2026-12-30T11:49:39Z,2026-12-30T11:49:39Z
-github,GitHub,operational,True,222.55,0,,,2026-12-30T11:49:39Z,2026-12-30T11:49:39Z
-hetzner,Hetzner,operational,True,306.32,0,,,2026-12-30T11:49:40Z,2026-12-30T11:49:40Z
-supabase,Supabase,operational,True,297.74,0,,,2026-12-30T11:49:40Z,2026-12-30T11:49:40Z
-vercel,Vercel,operational,True,470.09,0,,,2026-12-30T11:49:39Z,2026-12-30T11:49:39Z
+cloudflare,Cloudflare,degraded_performance,False,285.59,3,Network Interconnect issues in Phoenix,Workers|Queues|WARP,2026-12-30T12:49:44Z,2026-12-30T12:49:44Z
+github,GitHub,degraded_performance,False,199.29,1,Delays in Actions runner group updates,Actions,2026-12-30T12:49:44Z,2026-12-30T12:49:44Z
+hetzner,Hetzner,operational,True,294.84,0,,,2026-12-30T12:49:47Z,2026-12-30T12:49:47Z
+supabase,Supabase,operational,True,296.73,0,,,2026-12-30T12:49:47Z,2026-12-30T12:49:47Z
+vercel,Vercel,operational,True,2930.98,0,,,2026-12-30T12:49:44Z,2026-12-30T12:49:44Z

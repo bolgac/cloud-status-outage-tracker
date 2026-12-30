@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T08:49:25Z",
-  "checked_at": "2026-12-30T08:49:25Z",
+  "updated_at": "2026-12-30T09:49:30Z",
+  "checked_at": "2026-12-30T09:49:30Z",
   "count": 5,
   "providers": [
     {
@@ -8,64 +8,64 @@
       "name": "Cloudflare",
       "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": 311.99,
-      "incident_count": 2,
-      "active_incident_title": "Incorrect geo location for some Cloudflare WARP users",
+      "latency_ms": 293.67,
+      "incident_count": 3,
+      "active_incident_title": "Network Interconnect issues in Phoenix",
       "degraded_components": [
         "Workers",
         "Queues",
         "WARP"
       ],
-      "checked_at": "2026-12-30T08:49:25Z",
-      "updated_at": "2026-12-30T08:49:25Z"
+      "checked_at": "2026-12-30T09:49:30Z",
+      "updated_at": "2026-12-30T09:49:30Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 171.5,
+      "latency_ms": 300.84,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-30T08:49:25Z",
-      "updated_at": "2026-12-30T08:49:25Z"
+      "checked_at": "2026-12-30T09:49:30Z",
+      "updated_at": "2026-12-30T09:49:30Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 297.88,
+      "latency_ms": 295.77,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-30T08:49:26Z",
-      "updated_at": "2026-12-30T08:49:26Z"
+      "checked_at": "2026-12-30T09:49:31Z",
+      "updated_at": "2026-12-30T09:49:31Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 532.83,
+      "latency_ms": 497.48,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-30T08:49:26Z",
-      "updated_at": "2026-12-30T08:49:26Z"
+      "checked_at": "2026-12-30T09:49:31Z",
+      "updated_at": "2026-12-30T09:49:31Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 368.07,
+      "latency_ms": 326.88,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-30T08:49:26Z",
-      "updated_at": "2026-12-30T08:49:26Z"
+      "checked_at": "2026-12-30T09:49:30Z",
+      "updated_at": "2026-12-30T09:49:30Z"
     }
   ]
 }

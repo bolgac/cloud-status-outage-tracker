@@ -1,3 +1,4 @@
 id,provider,title,status,impact,affected_components,started_at,resolved_at,updated_at
+0cff0oosv7m5,cloudflare,Network Interconnect issues in Phoenix,investigating,minor,"Phoenix, United States - (PHX)",2026-12-30T08:49:56Z,,2026-12-30T08:50:20Z
 0ocqieaifg7h,cloudflare,Changes to Cloudflare Workers are not producing Event Subscription events,identified,minor,Workers|Queues,2026-11-10T01:53:58Z,,2026-11-11T05:05:06Z
 qknwl1v68721,cloudflare,Incorrect geo location for some Cloudflare WARP users,investigating,minor,WARP,2026-12-18T07:25:49Z,,2026-12-21T15:35:44Z

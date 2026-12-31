@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T17:51:42Z",
-  "count": 2,
+  "updated_at": "2026-12-31T18:51:47Z",
+  "count": 1,
   "incidents": [
     {
       "id": "qknwl1v68721",
@@ -14,17 +14,6 @@
       "started_at": "2026-12-18T07:25:49Z",
       "resolved_at": null,
       "updated_at": "2026-12-21T15:35:44Z"
-    },
-    {
-      "id": "01MB6FFN88X9SABZ0ED7ZQ1CXX",
-      "provider": "supabase",
-      "title": "Intermittent Network Issues",
-      "status": "monitoring",
-      "impact": "major",
-      "affected_components": [],
-      "started_at": "2026-12-31T16:38:43Z",
-      "resolved_at": null,
-      "updated_at": "2026-12-31T16:51:02Z"
     }
   ]
 }

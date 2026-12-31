@@ -1,3 +1,2 @@
 id,provider,title,status,impact,affected_components,started_at,resolved_at,updated_at
 qknwl1v68721,cloudflare,Incorrect geo location for some Cloudflare WARP users,investigating,minor,WARP,2026-12-18T07:25:49Z,,2026-12-21T15:35:44Z
-01MB6FFN88X9SABZ0ED7ZQ1CXX,supabase,Intermittent Network Issues,monitoring,major,,2026-12-31T16:38:43Z,,2026-12-31T16:51:02Z

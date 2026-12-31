@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:51:33Z",
-  "checked_at": "2026-12-31T15:51:33Z",
+  "updated_at": "2026-12-31T16:51:38Z",
+  "checked_at": "2026-12-31T16:51:38Z",
   "count": 5,
   "providers": [
     {
@@ -8,62 +8,62 @@
       "name": "Cloudflare",
       "status": "degraded_performance",
       "is_available": false,
-      "latency_ms": 290.78,
+      "latency_ms": 278.0,
       "incident_count": 1,
       "active_incident_title": "Incorrect geo location for some Cloudflare WARP users",
       "degraded_components": [
         "WARP"
       ],
-      "checked_at": "2026-12-31T15:51:33Z",
-      "updated_at": "2026-12-31T15:51:33Z"
+      "checked_at": "2026-12-31T16:51:38Z",
+      "updated_at": "2026-12-31T16:51:38Z"
     },
     {
       "provider": "github",
       "name": "GitHub",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 233.04,
+      "latency_ms": 310.66,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T15:51:33Z",
-      "updated_at": "2026-12-31T15:51:33Z"
+      "checked_at": "2026-12-31T16:51:38Z",
+      "updated_at": "2026-12-31T16:51:38Z"
     },
     {
       "provider": "hetzner",
       "name": "Hetzner",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 227.01,
+      "latency_ms": 230.97,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T15:51:34Z",
-      "updated_at": "2026-12-31T15:51:34Z"
+      "checked_at": "2026-12-31T16:51:39Z",
+      "updated_at": "2026-12-31T16:51:39Z"
     },
     {
       "provider": "supabase",
       "name": "Supabase",
       "status": "operational",
-      "is_available": true,
-      "latency_ms": 309.98,
-      "incident_count": 0,
-      "active_incident_title": null,
+      "is_available": false,
+      "latency_ms": 296.84,
+      "incident_count": 1,
+      "active_incident_title": "Intermittent Network Issues",
       "degraded_components": [],
-      "checked_at": "2026-12-31T15:51:34Z",
-      "updated_at": "2026-12-31T15:51:34Z"
+      "checked_at": "2026-12-31T16:51:39Z",
+      "updated_at": "2026-12-31T16:51:39Z"
     },
     {
       "provider": "vercel",
       "name": "Vercel",
       "status": "operational",
       "is_available": true,
-      "latency_ms": 493.95,
+      "latency_ms": 383.46,
       "incident_count": 0,
       "active_incident_title": null,
       "degraded_components": [],
-      "checked_at": "2026-12-31T15:51:34Z",
-      "updated_at": "2026-12-31T15:51:34Z"
+      "checked_at": "2026-12-31T16:51:38Z",
+      "updated_at": "2026-12-31T16:51:38Z"
     }
   ]
 }
